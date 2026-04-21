@@ -1,0 +1,304 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    scroll-margin-top: 120px;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #ffe5cc;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+#main-nav {
+    display: flex;
+    padding: 15px 20px;
+    justify-content: space-between;
+    background-color: #503c2d;
+    color: #fff;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+
+#main-nav img {
+    width: 75px;
+    height: 75px;
+    border-radius: 12px;
+}
+
+.hamburger {
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.hamburger>span {
+    background-color: #fff;
+    width: 25px;
+    height: 3px;
+    display: block;
+    position: relative;
+    transform-origin: center;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    position: fixed;
+    top: 105px;
+    left: -150%;
+    width: 100vw;
+    height: calc(100vh - 105px);
+    padding: 20px 15px;
+    background-color: rgba(111, 78, 55, 0.95);
+    transition: all 0.3s;
+}
+
+#menu-toggle:checked~.nav-links {
+    left: 0;
+}
+
+#menu-toggle:checked~label span:first-child {
+    transform: rotate(45deg);
+    top: 8px;
+}
+
+#menu-toggle:checked~label span:nth-child(2) {
+    display: none;
+}
+
+#menu-toggle:checked~label span:nth-child(3) {
+    transform: rotate(-45deg);
+}
+
+.nav-links li {
+    font-weight: 600;
+    margin: 20px 0;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.5rem;
+    display: block;
+    width: 100%;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+#main-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#start {
+    width: 100%;
+    height: 600px;
+    background-image: url("https://res.cloudinary.com/gagan/image/upload/v1594103861/hxg40qa8gzqk6lsvvkcs.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.opis {
+    max-width: 500px;
+    height: auto;
+    padding: 40px;
+    background-color: rgba(111, 78, 55, 0.95);
+    border-radius: 12px;
+    color: #fff;
+    text-align: center;
+}
+
+.opis h1 {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+#oferta {
+    width: 100%;
+    text-align: center;
+}
+
+#oferta h2 {
+    font-weight: 500;
+    margin: 20px;
+}
+
+.oferta-container {
+    width: 90%;
+    max-width: 800px;
+    height: auto;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.kafelek {
+    width: 200px;
+    height: 300px;
+    padding: 5px;
+    background-color: #6f4e37;
+    border-radius: 12px;
+    color: #fff;
+    margin: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.kafelek h3 {
+    font-weight: 500;
+}
+
+.kafelek img {
+    width: 175px;
+    height: 175px;
+    margin: 15px;
+    border-radius: 12px;
+    border: 2px solid #fff;
+}
+
+.kafelek:hover {
+    background-color: #906648;
+}
+
+#o-nas {
+    width: 100%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.o-nas-container {
+    width: 90%;
+    max-width: 800px;
+    height: auto;
+    padding: 40px;
+    background-color: #6f4e37;
+    border-radius: 12px;
+    color: #fff;
+    margin: auto;
+}
+
+#o-nas h2 {
+    font-weight: 500;
+    margin: 20px;
+}
+
+#kontakt {
+    width: 100%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#kontakt h2 {
+    font-weight: 500;
+    margin: 20px;
+}
+
+#kontakt form {
+    width: 90%;
+    max-width: 800px;
+    margin: auto;
+    background-color: #6f4e37;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-sizing: border-box;
+}
+
+#kontakt input,
+#kontakt textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 12px;
+    border: none;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+#kontakt textarea {
+    max-width: 100%;
+    min-height: 100px;
+    resize: vertical;
+}
+
+#kontakt button {
+    width: 150px;
+    padding: 10px;
+    border-radius: 12px;
+    border: none;
+    background-color: #503c2d;
+    color: #fff;
+    cursor: pointer;
+}
+
+#kontakt button:hover {
+    background-color: #3d2e23;
+}
+
+.stopka {
+    width: 100%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #503c2d;
+    color: #fff;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+@media (min-width: 768px) {
+    .hamburger {
+        display: none;
+    }
+
+    .nav-links {
+        width: auto;
+        height: auto;
+        flex-direction: row;
+        position: static;
+        background-color: transparent;
+    }
+
+    .nav-links li {
+        margin: 0 20px;
+    }
+
+    .nav-links a {
+        font-size: 1.2rem;
+    }
+
+    .oferta-container {
+        flex-direction: row;
+    }
+}
